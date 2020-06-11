@@ -21,3 +21,8 @@ You will be pouring the silicone into the cup, then pressing the other 2 pieces 
 
 3. **Apply the petroleum jelly or mold release** to the inside of the mold. You just need a thin layer over all of the internal pieces (except for the core, but it doesn't hurt to apply to the core as well).<br>
     This is to help disassemble the mold after pouring the silicone. It makes the pieces and silicone slide apart more easily. You can also use the petroleum jelly to seal any cracks in your mold.
+
+
+<br><br><br>
+***
+## [Casting Instructions](https://github.com/WeibelLab/SiliconeHalfMask/wiki/Mask-Instructions)
