@@ -25,4 +25,4 @@ You will be pouring the silicone into the cup, then pressing the other 2 pieces 
 
 <br><br><br>
 ***
-## [Casting Instructions](https://github.com/WeibelLab/SiliconeHalfMask/wiki/Mask-Instructions)
+## [Go to Casting Instructions](https://github.com/WeibelLab/SiliconeHalfMask/wiki/Mask-Instructions)
