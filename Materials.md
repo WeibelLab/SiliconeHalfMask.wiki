@@ -27,5 +27,14 @@ Recommended silicone suppliers:
 - [Mold Star 31t](https://www.smooth-on.com/products/mold-star-trade-31t/)
     - Identical to Mold Star 30 but with a *very* quick cure time (30 mins). Recommended if making a large number of masks. The short cure time will likely result in small bubbles in your mask from the mixing - this shouldn't be an issue, and they can always be filled after with more silicone.
 
-### (4.) Zip-ties, string, or clamps
+### 4. Mold Release
+You need something to help get the silicone out of the mold. Silicone won't *stick* to the mold, but it will create a strong suction. This doesn't need to be anything fancy. I use vaseline / petroleum jelly because it's non-toxic and highly versatile and you likely have some lying around the house already
+
+[Amazon - Petroleum Jelly](https://www.amazon.com/Vaseline-100-Petroleum-Jelly-Protectant/dp/B01IA95JHQ/ref=sr_1_5?dchild=1&keywords=petroleum%2Bjelly&qid=1591904846&sr=8-5&th=1)
+
+buying in bulk? - [13 oz 3 pack](https://www.amazon.com/Vaseline-Petroleum-Jelly-Original-pack/dp/B001ECQ4L2/ref=sr_1_3?crid=2JWMWNTG0ZLZM&dchild=1&keywords=petroleum+jelly&qid=1591904819&refinements=p_85%3A2470955011&rnid=2470954011&rps=1&sprefix=petroleu%2Caps%2C180&sr=8-3)
+
+You can usually find smaller containers at gas stations and in checkout lines. If you only plan on making one or two masks, you can even use certain chapsticks like [carmex](https://www.amazon.com/Carmex-Classisc-Balm-Medicated-0-35/dp/B00FBO278I/ref=sr_1_3?dchild=1&keywords=carmex&qid=1591905102&sr=8-3).
+
+### (5.) Zip-ties, string, or clamps
 While **not necessary** any one of these will make your life easier as they can be used to hold your mold together and prevent silicone from leaking out during casting.
