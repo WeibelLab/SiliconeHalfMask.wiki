@@ -1,9 +1,13 @@
-### [Home]()
+### [Home](https://github.com/WeibelLab/SiliconeHalfMask/wiki/)
 
 ### [Materials Needed](https://github.com/WeibelLab/SiliconeHalfMask/wiki/Materials)
 
-### [Printing Instructions]()
+### [Mask Instructions]()
+####    [Printing]()
+####    [Casting]()
 
-### [Casting Instructions]()
+### [Filter Instructions]()
+
+### [Head-strap Instructions]
 
 ### [Cleaning and Care]()
