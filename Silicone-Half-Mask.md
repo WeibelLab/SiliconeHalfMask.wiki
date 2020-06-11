@@ -1,4 +1,3 @@
-# Silicone Half Mask
 This mask is intended for use by anyone - we want to enable people with the ability to make their own protective masks no matter where they are in the world.
 
 The mask is cast using 2-part silicone, and the molds can be made with any common 3D printer.
@@ -18,9 +17,9 @@ We set out to create a mask which
 ## Navigation
 This Wiki provides instructions for making and caring for your masks. This mask design is free for all so long as it isn't used or adapted for personal profit.
 
-(Materials)[]
+[Materials](https://github.com/WeibelLab/SiliconeHalfMask/wiki/Materials)
 
-(3D Printing Instructions)[]
+[Mask Instructions](https://github.com/WeibelLab/SiliconeHalfMask/wiki/Mask-Instructions/)
 
-(Cleaning your mask)[]
+[Cleaning your mask](https://github.com/WeibelLab/SiliconeHalfMask/wiki/Cleaning-and-Care)
 
