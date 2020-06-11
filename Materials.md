@@ -1,6 +1,12 @@
 # Materials Needed
 this page contains a list of materials needed for manufacturing your masks
 
+## Shopping list:
+1. [PLA](https://www.amazon.com/s?k=PLA) or whatever filament you have. [No printer?](https://forms.gle/eEqPji2L2hjQS2gG6)
+2. [Silicone](https://www.smooth-on.com/products/mold-star-30/)
+3. [Petroleum Jelly](https://www.amazon.com/Vaseline-100-Petroleum-Jelly-Protectant/dp/B01IA95JHQ/ref=sr_1_5?dchild=1&keywords=petroleum%2Bjelly&qid=1591904846&sr=8-5&th=1)
+4. Clamps if you have them, if not: [Zip-ties](https://www.amazon.com/Releasable-Reusable-Multi-Purpose-Packed-Organizer/dp/B07WC3PV6S/ref=sr_1_3?crid=2PK27UJBX738I&dchild=1&keywords=zip+ties+reusable&qid=1591905474&sprefix=zip+ties+reu%2Caps%2C178&sr=8-3)
+
 ### 1. 3D Printer filament
 Any common rigid filament will work. See printing instructions for more information
 - PLA
