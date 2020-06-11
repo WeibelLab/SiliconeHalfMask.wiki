@@ -49,6 +49,7 @@ It may be slimy inside from the petroleum jelly - don't worry, you can wipe it o
 1. The clamped/tied pieces can be unfastened and pried apart fairly easily with a knife or other tool. Be careful not to accidentally poke a hole in your mask.
 2. Detatch the last 2 pieces:<br>
     Scrape away any silicone covering the hole at the bottom of the mask. Put a large screw driver or stick into the hole and use the finger grips on the top of the other piece to pry the two pieces apart.
+![prying apart the last pieces with a screw driver](https://github.com/WeibelLab/SiliconeHalfMask/raw/master/Media/Misc/demold.png)
 3. *Carefully* peel the mask off of the last piece it is wrapped around. You will need to stretch the silicone a bit to get it around the mold. Try not to rip it. If you do, see below.
 
 ### 5. Wash off and fix any rips / bubbles
