@@ -10,7 +10,7 @@ Any common rigid filament will work. See printing instructions for more informat
 
 We have not tested using flexible printing filaments like TPU and flexible PLA, but these should work just as well, perhaps better.
 
-* ABS isn't recommended because it likes to split and warp in large prints, and these molds are quite large
+*: ABS isn't recommended because it likes to split and warp in large prints, and these molds are quite large
 
 ##### No Printer?
 If you don't have a 3D printer, [let us know](https://forms.gle/eEqPji2L2hjQS2gG6) and we will try to ship you one.
