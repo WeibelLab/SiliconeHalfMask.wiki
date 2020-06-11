@@ -2,9 +2,9 @@
 
 ### [Materials Needed](https://github.com/WeibelLab/SiliconeHalfMask/wiki/Materials)
 
-### [Mask Instructions](https://github.com/WeibelLab/SiliconeHalfMask/wiki/Mask-Instructions/)<br>
-    [Printing](https://github.com/WeibelLab/SiliconeHalfMask/wiki/Mask-Printing-Instructions)<br>
-    [Casting](https://github.com/WeibelLab/SiliconeHalfMask/wiki/Casting-the-Mask)
+### [Mask Instructions](https://github.com/WeibelLab/SiliconeHalfMask/wiki/Mask-Instructions/)
+**[Printing](https://github.com/WeibelLab/SiliconeHalfMask/wiki/Mask-Printing-Instructions)**<br>
+**[Casting](https://github.com/WeibelLab/SiliconeHalfMask/wiki/Casting-the-Mask)**
 
 ### [Filter Instructions](https://github.com/WeibelLab/SiliconeHalfMask/wiki/Filter-Instructions)
 
