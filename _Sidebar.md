@@ -1,4 +1,4 @@
-### [Home](https://github.com/WeibelLab/SiliconeHalfMask/wiki/)
+### [Home](https://github.com/WeibelLab/SiliconeHalfMask/wiki/Silicone-Half-Mask)
 
 ### [Materials Needed](https://github.com/WeibelLab/SiliconeHalfMask/wiki/Materials)
 
