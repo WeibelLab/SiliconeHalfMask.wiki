@@ -51,7 +51,7 @@ It may be slimy inside from the petroleum jelly - don't worry, you can wipe it o
     Scrape away any silicone covering the hole at the bottom of the mask. Put a large screw driver or stick into the hole and use the finger grips on the top of the other piece to pry the two pieces apart.
 3. *Carefully* peel the mask off of the last piece it is wrapped around. You will need to stretch the silicone a bit to get it around the mold. Try not to rip it. If you do, see below.
 
-### 7. Wash off and fix any rips / bubbles
+### 5. Wash off and fix any rips / bubbles
 Scrub off any petroleum jelly on the mask. Soap and water works well.
 
 **If you have rips or giant bubbles** do not fret. The bubbles likely don't need to be filled unless you think they might tear with use. Rips can be patched with more silicone! Just mix a little bit more silicone, wipe it over the rip/bubble and let it cure. 
