@@ -7,6 +7,7 @@ How to cast 2-part silicone, mold release, de-molding, patching rips and bubbles
 
 ## Also see
 ### [Materials Needed](https://github.com/WeibelLab/SiliconeHalfMask/wiki/materials)
+What you need to purchase before getting started
 
 ### [Filter Instructions](https://github.com/WeibelLab/SiliconeHalfMask/wiki/Filter-Instructions)
 The different filter options you have and how to make/buy them
