@@ -5,6 +5,9 @@ Full Video Walkthrough found [here](https://youtu.be/Uq5t_1ymEw4)
 
 ### 1. Assemble mold (if you haven't yet)
 ![Mold assembly visual. The two base pieces form a cup like shape and the base of the mold. The two other pieces fit together to press into the cup-like base. If needed, the little pins fit inside the 2nd 2 pieces to hold them together.](https://github.com/WeibelLab/SiliconeHalfMask/raw/master/Media/Mold/View4.png)
+
+[clip of mold pieces fitting together](https://github.com/WeibelLab/SiliconeHalfMask/raw/master/Media/Misc/General%20Mold%20Assembly.gif)
+
 1. Fit the left and right base pieces together to form a cup. <br>
     There are some pins to help with alignment, and slots for the zip-ties/string. Clamps can be used instead if you have them.
 2. Push the core and top pieces together.
@@ -12,7 +15,8 @@ Full Video Walkthrough found [here](https://youtu.be/Uq5t_1ymEw4)
     - The two pieces should form a tight enough fit to stay together on their own, but if there is too much slop, you can use the pins to hold them together.<br>
 You will be pouring the silicone into the cup, then pressing the other 2 pieces into the cup. They should fit snuggly in place.
 
-[![Mold Assembly using zip ties](http://img.youtube.com/vi/wzsg9XD4hMo/0.jpg)](http://www.youtube.com/watch?v=wzsg9XD4hMo "Zip Tie Assembly")
+
+[![Mold Assembly using zip ties](https://github.com/WeibelLab/SiliconeHalfMask/raw/master/Media/Misc/General%20Zip%20Tie.gif)](http://www.youtube.com/watch?v=wzsg9XD4hMo "Zip Tie Assembly")
 
 3. **Apply the petroleum jelly or mold release** to the inside of the mold. You just need a thin layer over all of the internal pieces (except for the core, but it doesn't hurt to apply to the core as well).<br>
     This is to help disassemble the mold after pouring the silicone. It makes the pieces and silicone slide apart more easily. You can also use the petroleum jelly to seal any cracks in your mold.
