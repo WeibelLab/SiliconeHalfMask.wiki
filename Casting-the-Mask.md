@@ -1,4 +1,6 @@
 Full Video Walkthrough found [here](https://youtu.be/Uq5t_1ymEw4)
+[![Full video walkthrough](http://img.youtube.com/vi/Uq5t_1ymEw4/0.jpg)](http://www.youtube.com/watch?v=Uq5t_1ymEw4 "Casting Walkthrough")
+
 
 ### 1. Assemble mold (if you haven't yet)
 ![Mold assembly visual. The two base pieces form a cup like shape and the base of the mold. The two other pieces fit together to press into the cup-like base. If needed, the little pins fit inside the 2nd 2 pieces to hold them together.](https://github.com/WeibelLab/SiliconeHalfMask/raw/master/Media/Mold/View4.png)
