@@ -9,19 +9,18 @@ Full Video Walkthrough found [here](https://youtu.be/Uq5t_1ymEw4)
     - The two pieces should form a tight enough fit to stay together on their own, but if there is too much slop, you can use the pins to hold them together.<br>
 You will be pouring the silicone into the cup, then pressing the other 2 pieces into the cup. They should fit snuggly in place.
 
-
-
-<iframe width="966" height="543" src="https://www.youtube.com/embed/wzsg9XD4hMo" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+[![Mold Assembly using zip ties](http://img.youtube.com/vi/wzsg9XD4hMo/0.jpg)](http://www.youtube.com/watch?v=wzsg9XD4hMo "Zip Tie Assembly")
 
 3. **Apply the petroleum jelly or mold release** to the inside of the mold. You just need a thin layer over all of the internal pieces (except for the core, but it doesn't hurt to apply to the core as well).<br>
     This is to help disassemble the mold after pouring the silicone. It makes the pieces and silicone slide apart more easily. You can also use the petroleum jelly to seal any cracks in your mold.
 
-<iframe width="966" height="543" src="https://www.youtube.com/embed/ud8_kBQaXbw" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+[![Applying petroleum jelly to mold](http://img.youtube.com/vi/ud8_kBQaXbw/0.jpg)](http://www.youtube.com/watch?v=ud8_kBQaXbw "Apply Mold Release")
 
 ### 2. Mix the silicone
 If you've ever used 2 part epoxy before - this process is identical.
 
-<iframe width="966" height="543" src="https://www.youtube.com/embed/1Z4Fxj48X-c" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+[![Mixing silicone](http://img.youtube.com/vi/1Z4Fxj48X-c/0.jpg)](http://www.youtube.com/watch?v=1Z4Fxj48X-c "Mixing Silicone")
+
 
 #### Setup your workspace
 - Silicone isn't dangerous, but wear gloves if you have them - just so you don't get it everywhere.
