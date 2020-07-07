@@ -5,6 +5,8 @@ What filament to use, print settings, download files, etc.
 ## [Casting Instructions](https://github.com/WeibelLab/SiliconeHalfMask/wiki/Casting-the-Mask)
 How to cast 2-part silicone, mold release, de-molding, patching rips and bubbles
 
+[![Full video walkthrough](http://img.youtube.com/vi/Uq5t_1ymEw4/0.jpg)](http://www.youtube.com/watch?v=Uq5t_1ymEw4 "Casting Walkthrough")
+
 <br><br><br>
 ***
 
