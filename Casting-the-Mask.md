@@ -1,3 +1,5 @@
+Full Video Walkthrough found [here](https://youtu.be/Uq5t_1ymEw4)
+
 ### 1. Assemble mold (if you haven't yet)
 ![Mold assembly visual. The two base pieces form a cup like shape and the base of the mold. The two other pieces fit together to press into the cup-like base. If needed, the little pins fit inside the 2nd 2 pieces to hold them together.](https://github.com/WeibelLab/SiliconeHalfMask/raw/master/Media/Mold/View4.png)
 1. Fit the left and right base pieces together to form a cup. <br>
@@ -7,12 +9,19 @@
     - The two pieces should form a tight enough fit to stay together on their own, but if there is too much slop, you can use the pins to hold them together.<br>
 You will be pouring the silicone into the cup, then pressing the other 2 pieces into the cup. They should fit snuggly in place.
 
+
+
+<iframe width="966" height="543" src="https://www.youtube.com/embed/wzsg9XD4hMo" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+
 3. **Apply the petroleum jelly or mold release** to the inside of the mold. You just need a thin layer over all of the internal pieces (except for the core, but it doesn't hurt to apply to the core as well).<br>
     This is to help disassemble the mold after pouring the silicone. It makes the pieces and silicone slide apart more easily. You can also use the petroleum jelly to seal any cracks in your mold.
 
+<iframe width="966" height="543" src="https://www.youtube.com/embed/ud8_kBQaXbw" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 ### 2. Mix the silicone
 If you've ever used 2 part epoxy before - this process is identical.
+
+<iframe width="966" height="543" src="https://www.youtube.com/embed/1Z4Fxj48X-c" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 #### Setup your workspace
 - Silicone isn't dangerous, but wear gloves if you have them - just so you don't get it everywhere.
