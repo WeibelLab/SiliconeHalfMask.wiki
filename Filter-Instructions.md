@@ -8,23 +8,18 @@ There are currently 2 options for creating your filter
 4. (only for DIY:) Tie a surgical mask or other filter material to the filter adapter using a rubber band.
 
 #### Filters
-DIY Filter | Honeywell Filter 
------------|-----------------
-[link](https://github.com/WeibelLab/SiliconeHalfMask/raw/master/Models/stl/Filters/Printable/DIY.stl) | [link](https://github.com/WeibelLab/SiliconeHalfMask/raw/master/Models/stl/Filters/Printable/Honeywell_North.stl)
-<img alt="Photo of a person wearing the completed mask with a DIY filter" src="https://github.com/WeibelLab/SiliconeHalfMask/raw/master/Media/DIY%20Filter%20Photos/Med%20Ortho.jpg"> | <img alt="Photo of a person wearing the completed mask with a Honeywell Filter" src="">
-Print with 0.3 layer height or smaller | Print with 0.2 layer height or smaller
-Filtration ability tested &#10004 | Filtration ability tested &#10004
-
 <table>
 <thead>
   <tr>
-    <td>DIY Filter</td>
-    <td>Honeywell Filter</td>
+    <td><a href="https://github.com/WeibelLab/SiliconeHalfMask/raw/master/Models/stl/Filters/Printable/DIY.stl">DIY Filter</a></td>
+    <td><a href="https://github.com/WeibelLab/SiliconeHalfMask/raw/master/Models/stl/Filters/Printable/Honeywell_North.stl">Honeywell Filter</a></td>
   </tr>
 </thead>
 
 <tbody>
   <tr>
+    <td><img alt="Photo of a person wearing the completed mask with a DIY filter" src="https://github.com/WeibelLab/SiliconeHalfMask/raw/master/Media/DIY%20Filter%20Photos/Med%20Ortho.jpg"></td>
+    <td><img alt="Photo of a person wearing the completed mask with a Honeywell Filter" src=""></td>
   </tr>
 
   <tr>Print Settings</tr>
