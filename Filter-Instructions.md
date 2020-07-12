@@ -13,6 +13,32 @@ DIY Filter | Honeywell Filter
 [link](https://github.com/WeibelLab/SiliconeHalfMask/raw/master/Models/stl/Filters/Printable/DIY.stl) | [link](https://github.com/WeibelLab/SiliconeHalfMask/raw/master/Models/stl/Filters/Printable/Honeywell_North.stl)
 <img alt="Photo of a person wearing the completed mask with a DIY filter" src="https://github.com/WeibelLab/SiliconeHalfMask/raw/master/Media/DIY%20Filter%20Photos/Med%20Ortho.jpg"> | <img alt="Photo of a person wearing the completed mask with a Honeywell Filter" src="">
 Print with 0.3 layer height or smaller | Print with 0.2 layer height or smaller
+Filtration ability tested &#10004 | Filtration ability tested &#10004
+
+<table>
+<thead>
+  <tr>
+    <td>DIY Filter</td>
+    <td>Honeywell Filter</td>
+  </tr>
+</thead>
+
+<tbody>
+  <tr>
+  </tr>
+
+  <tr>Print Settings</tr>
+  <tr>
+    <td>0.3 layer height or smaller</td>
+    <td>0.2 layer height or smaller</td>
+  </tr>
+
+  <tr>Tested Filtration Ability</tr>
+  <tr>
+    <td>&#10004</td>
+    <td>&#10008</td>
+</tbody>
+<table/>
 
 ### Casting Filters
 > This method is only intended for those making molds to send to people who don't have 3d printers.
