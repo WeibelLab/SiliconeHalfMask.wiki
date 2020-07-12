@@ -11,8 +11,8 @@ There are currently 2 options for creating your filter
 <table>
 <thead>
   <tr>
-    <td><a href="https://github.com/WeibelLab/SiliconeHalfMask/raw/master/Models/stl/Filters/Printable/DIY.stl">DIY Filter</a></td>
-    <td><a href="https://github.com/WeibelLab/SiliconeHalfMask/raw/master/Models/stl/Filters/Printable/Honeywell_North.stl">Honeywell Filter</a></td>
+    <th><a href="https://github.com/WeibelLab/SiliconeHalfMask/raw/master/Models/stl/Filters/Printable/DIY.stl">DIY Filter</a></th>
+    <th><a href="https://github.com/WeibelLab/SiliconeHalfMask/raw/master/Models/stl/Filters/Printable/Honeywell_North.stl">Honeywell Filter</a></th>
   </tr>
 </thead>
 
@@ -22,13 +22,13 @@ There are currently 2 options for creating your filter
     <td><img alt="Photo of a person wearing the completed mask with a Honeywell Filter" src=""></td>
   </tr>
 
-  <tr>Print Settings</tr>
+  <tr><td colspan="100%">Print Settings</td></tr>
   <tr>
     <td>0.3 layer height or smaller</td>
     <td>0.2 layer height or smaller</td>
   </tr>
 
-  <tr>Tested Filtration Ability</tr>
+  <tr><td colspan="100%">Tested Filtration Ability</td></tr>
   <tr>
     <td>&#10004</td>
     <td>&#10008</td>
