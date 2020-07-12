@@ -10,7 +10,7 @@ There are currently 2 options for creating your filter
 #### Filters
 DIY Filter | Honeywell Filter 
 -----------|-----------------
-<img alt="Photo of a person wearing the completed mask with a DIY filter" src="https://github.com/WeibelLab/SiliconeHalfMask/raw/master/Media/DIY%20Filter%20Photos/Med%20Ortho.jpg" maxWidth="40%"> | <img alt="Photo of a person wearing the completed mask with a Honeywell Filter" src="" maxWidth="40%">
+<img alt="Photo of a person wearing the completed mask with a DIY filter" src="https://github.com/WeibelLab/SiliconeHalfMask/raw/master/Media/DIY%20Filter%20Photos/Med%20Ortho.jpg" max-width="40%"> | <img alt="Photo of a person wearing the completed mask with a Honeywell Filter" src="" max-width="40%">
 Print with 0.3 layer height or smaller | Print with 0.2 layer height or smaller
 
 ### Casting Filters
