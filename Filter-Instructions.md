@@ -7,6 +7,9 @@ There are currently 2 options for creating your filter
 3. Insert into mask
 4. (only for DIY:) Tie a surgical mask or other filter material to the filter adapter using a rubber band.
 
+#### DIY Filter
+![Photo of person wearing the mask with a DIY filter](https://github.com/WeibelLab/SiliconeHalfMask/raw/master/Media/DIY%20Filter%20Photos/Med%20Ortho.jpg =50%x)
+
 ### Casting Filters
 > This method is only intended for those making molds to send to people who don't have 3d printers.
 
