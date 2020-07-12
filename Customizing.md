@@ -1,0 +1,3 @@
+If you want to make your own filters, or adapt the mask in some way, you are welcome to either fork this repository, or download and modify the [CAD files](https://github.com/WeibelLab/SiliconeHalfMask/tree/master/Models/CAD) which were made in AutoDesk Inventor. Everything is protected under the Apache license and can be modified freely so long as the results of the modification are made free to the public (you can sell the results).
+
+If you come across problems or want to get in touch, make a post in the [issues section](https://github.com/WeibelLab/SiliconeHalfMask/issues) (doesn't have to be an 'issue' to make a post)
