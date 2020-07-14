@@ -7,8 +7,8 @@ Print using whatever 3D printing filament you have available to you. The prints 
 - 1.3 mm wall thickness
 - 70 mm/s print speed
 
-#### [Download files here](https://forms.gle/NGHQzp5zcny6RPxs9)
-We'll ask you some quick questions before redirecting you to the files.
+**We'll ask you some questions before you download. Please fill out the questionnaire and we will redirect you to the files.**
+#### [Questionnaire / Download files](https://forms.gle/NGHQzp5zcny6RPxs9)
 
 ### Assemble mold
 ![Mold assembly visual. The two base pieces form a cup like shape and the base of the mold. The two other pieces fit together to press into the cup-like base. If needed, the little pins fit inside the 2nd 2 pieces to hold them together.](https://github.com/WeibelLab/SiliconeHalfMask/raw/master/Media/Mold/View4.png)
