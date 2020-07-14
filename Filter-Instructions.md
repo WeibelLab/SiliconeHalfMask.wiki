@@ -38,7 +38,7 @@ There are currently 2 options for creating your filter
 ### Casting Filters
 > This method is only intended for those making molds to send to people who don't have 3d printers.
 
-1. But a castable hard polyurethane like [this one](https://www.smooth-on.com/products/smooth-cast-onyx-fast/)
+1. Buy a 2 part hard (about 40D durometer is good) polyurethane like [this one](https://www.smooth-on.com/products/smooth-cast-onyx-fast/)
 2. Print the [mold space](https://github.com/WeibelLab/SiliconeHalfMask/blob/master/Models/stl/Filters/Castable/MoldSpace.stl) and the [filter structure](https://github.com/WeibelLab/SiliconeHalfMask/blob/master/Models/stl/Filters/Castable/) of your choice.
 3. Assemble the 3 pieces and pour silicone into the mold space to create your mold. (follow the [casting instructions](https://github.com/WeibelLab/SiliconeHalfMask/wiki/Casting-the-Mask) as needed)
 4. Break apart mold
