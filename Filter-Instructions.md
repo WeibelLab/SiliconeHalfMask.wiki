@@ -19,7 +19,7 @@ There are currently 2 options for creating your filter
 <tbody>
   <tr>
     <td><img alt="Photo of a person wearing the completed mask with a DIY filter" src="https://github.com/WeibelLab/SiliconeHalfMask/raw/master/Media/DIY%20Filter%20Photos/Med%20Ortho.jpg"></td>
-    <td><img alt="Photo of a person wearing the completed mask with a Honeywell Filter" src=""></td>
+    <td><img alt="Photo of a person wearing the completed mask with a Honeywell Filter" src="https://github.com/WeibelLab/SiliconeHalfMask/raw/master/Media/Honeywell%20Filter%20Photos/Med%20Ortho.jpg"></td>
   </tr>
 
   <tr><td colspan="100%">Print Settings</td></tr>
