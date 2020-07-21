@@ -30,8 +30,8 @@ There are currently 2 options for creating your filter
 
   <tr><td colspan="100%">Tested Filtration Ability</td></tr>
   <tr>
-    <td>&#10004</td>
     <td>&#10008</td>
+    <td>&#10004 Fit Factor of 50 on bearded face (1.8% calculated leakage)</td>
 </tbody>
 <table/>
 
