@@ -18,8 +18,8 @@ You will be pouring the silicone into the cup, then pressing the other 2 pieces 
 
 [![Mold Assembly using zip ties](https://github.com/WeibelLab/SiliconeHalfMask/raw/master/Media/Misc/General%20Zip%20Tie.gif)](http://www.youtube.com/watch?v=wzsg9XD4hMo "Zip Tie Assembly")
 
-3. **Apply the petroleum jelly or mold release** to the inside of the mold. You just need a thin layer over all of the internal pieces (except for the core, but it doesn't hurt to apply to the core as well).<br>
-    This is to help disassemble the mold after pouring the silicone. It makes the pieces and silicone slide apart more easily. You can also use the petroleum jelly to seal any cracks in your mold.
+3. **Apply the petroleum jelly or mold release** to the inside of the mold. You just need a thin layer over all of the internal pieces.<br>
+    This is to help disassemble the mold after pouring the silicone. It makes the pieces and silicone slide apart more easily. You can also use the petroleum jelly to seal any cracks in your mold. (If you find yourself struggling to get the cast mask off of the core without ripping it, try adding more petroleum jelly to the front of that piece)
 
 [![Applying petroleum jelly to mold](http://img.youtube.com/vi/ud8_kBQaXbw/0.jpg)](http://www.youtube.com/watch?v=ud8_kBQaXbw "Apply Mold Release")
 
