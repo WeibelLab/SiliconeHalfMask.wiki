@@ -31,7 +31,7 @@ There are currently 2 options for creating your filter
   <tr><td colspan="100%">Tested Filtration Ability</td></tr>
   <tr>
     <td>&#10008 Untested</td>
-    <td>&#10004 Fit Factor of 109 (0.88% calculated leakage)</td>
+    <td>&#10004 Quantitative Fit Factor of 109 (0.88% calculated leakage) - passes OSHA</td>
 </tbody>
 <table/>
 
